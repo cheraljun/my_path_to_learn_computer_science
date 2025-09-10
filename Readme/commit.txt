@@ -1,0 +1,64 @@
+# 计算机科学学习项目提交指令 - 使用HTTPS方式
+# 目标仓库: https://github.com/cheraljun/my_path_to_learn_computer_science
+
+# 1. 初始化Git仓库
+git init
+
+# 2. 配置Git用户信息（如果还没有配置的话）
+git config user.name "cheraljun"
+git config user.email "your_email@example.com"
+
+# 3. 创建.gitignore文件（可选）
+echo "*.log" > .gitignore
+echo "__pycache__/" >> .gitignore
+echo "*.pyc" >> .gitignore
+echo ".env" >> .gitignore
+
+# 4. 添加所有文件到暂存区
+git add .
+
+# 5. 查看文件状态
+git status
+
+# 6. 提交更改
+git commit -m "🚀 计算机科学学习项目首次提交
+
+✨ 功能特性:
+- Python基础语法学习代码
+- 前端HTML/CSS/JavaScript学习示例
+- MySQL数据库操作练习
+- RPA自动化脚本（Playwright）
+- 网络爬虫新闻聚合工具
+
+🔒 隐私保护:
+- 已移除所有个人敏感信息
+- API密钥已替换为占位符
+- 个人邮箱和密码已脱敏
+- 真实姓名已替换为示例数据
+
+📁 项目结构:
+- Main/PythonCode/: Python学习代码
+- Main/Client/: 前端学习代码
+- Main/MySQL/: 数据库学习代码
+- Main/Rpa/: 自动化脚本
+- Readme/: 项目说明文档
+
+学习记录 | Privacy Protected | Ready for Public"
+
+# 7. 添加远程仓库（HTTPS方式）
+git remote add origin https://github.com/cheraljun/my_path_to_learn_computer_science.git
+
+# 8. 查看远程仓库
+git remote -v
+
+# 9. 推送到远程仓库（首次推送）
+git push -u origin master
+
+# 如果遇到分支名问题，可以使用以下命令：
+# git branch -M main
+# git push -u origin main
+
+# 后续更新时使用：
+# git add .
+# git commit -m "更新描述"
+# git push
